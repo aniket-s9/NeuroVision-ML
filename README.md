@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
 # EEG Eye State — Machine Learning Production Pipeline
 
 A modular, production-ready Python Machine Learning project that classifies whether a subject's eyes are **open (0)** or **closed (1)** from 14 continuous EEG sensor measurements (**UCI Machine Learning Repository, Dataset ID: 264**).

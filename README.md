@@ -172,7 +172,3 @@ In continuous EEG, temporally adjacent samples (sampled every ~7.8 ms) exhibit s
 =======
 # NeuroVision-ML
 An end-to-end machine learning pipeline for EEG signal analysis and eye-state classification using feature engineering, ensemble learning, hyperparameter optimization, and model evaluation.
->>>>>>> 1bd62305ffc59722c85abc7f2d534701e21f5806
-=======
-
->>>>>>> 4d101fc5e09254343ccdadcdec77c7fe937473fc

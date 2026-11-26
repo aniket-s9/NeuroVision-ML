@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # EEG Eye State — Machine Learning Production Pipeline
 
 A modular, production-ready Python Machine Learning project that classifies whether a subject's eyes are **open (0)** or **closed (1)** from 14 continuous EEG sensor measurements (**UCI Machine Learning Repository, Dataset ID: 264**).
@@ -169,3 +170,7 @@ In continuous EEG, temporally adjacent samples (sampled every ~7.8 ms) exhibit s
 1. **Single-Subject Recording**: Data represents one 117-second session for one participant; models cannot generalize to cross-subject populations without multi-subject datasets.
 2. **Frequency Domain Features**: The raw dataset lacks spectral features. In future iterations, computing Power Spectral Density (PSD) in Delta (0.5–4 Hz), Theta (4–8 Hz), Alpha (8–13 Hz), and Beta (13–30 Hz) bands would enhance temporal generalization.
 3. **Deep Sequence Modeling**: Recurrent architectures (LSTM, GRU, 1D-CNN) with sliding window sequences would explicitly model temporal dependencies and resolve chronological degradation.
+=======
+# NeuroVision-ML
+An end-to-end machine learning pipeline for EEG signal analysis and eye-state classification using feature engineering, ensemble learning, hyperparameter optimization, and model evaluation.
+>>>>>>> 1bd62305ffc59722c85abc7f2d534701e21f5806
